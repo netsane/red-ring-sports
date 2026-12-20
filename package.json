@@ -1,17 +1,11 @@
 {
   "name": "red-ring-sports-monolith",
-  "version": "1.0.0",
   "private": true,
+  "version": "1.0.0",
   "scripts": {
-    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
-    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "dev:server": "npm run dev --prefix server",
-    "dev:client": "npm run dev --prefix client",
-    "build": "npm run build --prefix client",
+    "dev": "npm run dev --prefix client",
+    "build": "npm install --prefix client && npm run build --prefix client",
     "start": "npm run start --prefix server",
     "db:init": "npm run db:init --prefix server"
-  },
-  "devDependencies": {
-    "concurrently": "^9.1.0"
   }
 }
